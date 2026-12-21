@@ -1,3 +1,5 @@
+[![Lifecycle: deprecated](https://img.shields.io/badge/lifecycle-deprecated-orange.svg)](https://github.com/PecanProject/betydata)
+
 > [!IMPORTANT]
 > **BETYdb is archived; development has moved to [pecanproject/betydata](https://github.com/PecanProject/betydata).**
 >
