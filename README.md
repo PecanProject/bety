@@ -1,7 +1,9 @@
 # BETYdb
 
 > [!IMPORTANT]
-> **BETYdb is archived; development has moved to [pecanproject/betydata](https://github.com/PecanProject/betydata).**
+> **The original BETYdb Rails Application and Postgres database have been deprecated** 
+> 
+> Data and development have moved to [pecanproject/betydata](https://github.com/PecanProject/betydata).**
 >
 > The original Ruby on Rails web application has been retired. Public BETYdb data, documentation, and tools for accessing and analyzing the data are now maintained in [PecanProject/betydata](https://github.com/PecanProject/betydata), an open-source R data package with an accompanying website.
 >
