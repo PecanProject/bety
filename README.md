@@ -1,4 +1,4 @@
-[![Lifecycle: deprecated](https://img.shields.io/badge/lifecycle-deprecated-orange.svg)](https://github.com/PecanProject/betydata)
+# BETYdb
 
 > [!IMPORTANT]
 > **BETYdb is archived; development has moved to [pecanproject/betydata](https://github.com/PecanProject/betydata).**
@@ -9,7 +9,10 @@
 >
 > Please direct new questions, bug reports, and contributions related to public BETYdb data and the new website to [betydata](https://github.com/PecanProject/betydata/issues).
 
-# BETYdb
+
+[![Lifecycle: deprecated](https://img.shields.io/badge/lifecycle-deprecated-orange.svg)](https://github.com/PecanProject/betydata)
+
+
 
 [![DOI](https://zenodo.org/badge/4469/PecanProject/bety.svg)](https://zenodo.org/badge/latestdoi/4469/PecanProject/bety)
 
